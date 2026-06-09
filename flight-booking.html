@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flight Booking</title>
+  <link rel="stylesheet" href="flight.css">
+</head>
+<body>
+
+<header class="flight-header">
+  <h1>Flight Booking</h1>
+</header>
+
+<section class="flight-container">
+
+  <div class="box">
+    <h2 id="flightName"></h2>
+    <p id="flightPrice"></p>
+  </div>
+
+  <!-- OFFERS SECTION -->
+<div class="box">
+  <h2>🔥 Select Your Offer</h2>
+  <div id="offers"></div>
+
+  <p id="selectedOfferText">No offer selected</p>
+</div>
+
+<!-- ✅ FINAL PRICE (PLACE HERE) -->
+<div class="box">
+  <h2 id="finalPrice">Final Price: ₹0</h2>
+</div>
+
+<!-- PASSENGER DETAILS -->
+<div class="box">
+  <h2>Passenger Details</h2>
+  ...
+</div>
+
+  <div class="box">
+    <h3>Passenger Details</h3>
+    <input type="text" placeholder="Full Name">
+    <input type="tel" placeholder="Phone">
+  </div>
+
+  <div class="box">
+    <h3>Payment</h3>
+    <input type="text" placeholder="Card Number">
+    <input type="text" placeholder="Name">
+  </div>
+
+  <button onclick="confirmFlight()">Confirm Booking</button>
+
+</section>
+
+<script>
+document.getElementById("flightName").innerText =
+  localStorage.getItem("flight");
+
+document.getElementById("flightPrice").innerText =
+  "Price: ₹" + localStorage.getItem("price");
+
+function confirmFlight(){
+  alert("Flight booked successfully ✈️");
+}
+
+
+
+let selectedOffer = null;
+
+const offersData = [
+  { id: 1, title: "Early Bird Discount", desc: "Book 30 days before", discount: 500 },
+  { id: 2, title: "Weekend Offer", desc: "Travel Saturday/Sunday", discount: 700 },
+  { id: 3, title: "Student Special", desc: "Valid ID required", discount: 10 }, // percent
+  { id: 4, title: "Family Package", desc: "Min 3 passengers", discount: 1200 }
+];
+
+// base flight price (example)
+let basePrice = parseInt(localStorage.getItem("price")) || 5000;
+
+function loadOffers() {
+  let box = document.getElementById("offers");
+  let html = "";
+
+  offersData.forEach(o => {
+    html += `
+      <div class="offer-card" onclick="selectOffer(${o.id}, this)">
+        <h3>${o.title}</h3>
+        <p>${o.desc}</p>
+        <span>${o.discount}${o.id === 3 ? "% OFF" : " OFF"}</span>
+      </div>
+    `;
+  });
+
+  box.innerHTML = html;
+}
+
+function selectOffer(id, element) {
+
+  // remove old selection highlight
+  document.querySelectorAll(".offer-card").forEach(c => {
+    c.classList.remove("active-offer");
+  });
+
+  element.classList.add("active-offer");
+
+  selectedOffer = offersData.find(o => o.id === id);
+
+  document.getElementById("selectedOfferText").innerText =
+    "Selected: " + selectedOffer.title;
+
+  updatePrice();
+}
+
+function updatePrice() {
+  let finalPrice = basePrice;
+
+  if (selectedOffer) {
+    if (selectedOffer.id === 3) {
+      // percent discount
+      finalPrice = basePrice - (basePrice * selectedOffer.discount / 100);
+    } else {
+      finalPrice = basePrice - selectedOffer.discount;
+    }
+  }
+
+  document.getElementById("finalPrice").innerText =
+    "Final Price: ₹" + Math.max(finalPrice, 0);
+}
+
+function confirmFlight() {
+  alert("Flight booked successfully ✈️");
+}
+
+loadOffers();
+
+
+</script>
+
+</body>
+</html>

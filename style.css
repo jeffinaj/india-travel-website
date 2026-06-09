@@ -1,0 +1,477 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f3e8ff, #ede9fe);
+}
+
+/* TOPBAR */
+.topbar {
+  background: linear-gradient(90deg, #7c3aed, #a855f7);
+  color: white;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #4c1d95, #6d28d9);
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #e9d5ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.btn {
+  background: linear-gradient(90deg, #c084fc, #a855f7);
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* HERO */
+.hero {
+  height: 350px;
+  background: url("https://source.unsplash.com/1200x500/?india,travel") no-repeat center/cover;
+  position: relative;
+}
+
+.overlay {
+  background: linear-gradient(rgba(76,29,149,0.6), rgba(168,85,247,0.6));
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay h1 {
+  color: white;
+  font-size: 42px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.title h2 {
+  font-size: 34px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.title p {
+  color: #6b21a8;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(124,58,237,0.2);
+  transition: 0.4s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  background: linear-gradient(90deg, #7c3aed, #c084fc);
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.card p {
+  padding: 10px;
+  color: #555;
+  text-align: center;
+}
+
+.card a {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ec4899, #7c3aed);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.footer {
+  background: linear-gradient(135deg, #4c1d95, #7c3aed);
+  color: white;
+  padding-top: 40px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 0 30px 30px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e9d5ff;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #fff;
+  padding-left: 5px;
+}
+
+/* SOCIAL */
+.social {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.social a {
+  margin: 0 10px;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #facc15;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 14px;
+}
+
+
+.contact {
+  padding: 50px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #ede9fe, #f3e8ff);
+}
+
+.contact h2 {
+  font-size: 32px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.contact p {
+  color: #6b21a8;
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  gap: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.contact-info {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(124,58,237,0.2);
+}
+
+.contact-info h3 {
+  margin-bottom: 10px;
+}
+
+.contact-form {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(124,58,237,0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.contact-form button {
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  transform: scale(1.05);
+}
+
+.packages {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f3e8ff, #ede9fe);
+}
+
+.packages h2 {
+  font-size: 34px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.packages p {
+  color: #6b21a8;
+  margin-bottom: 30px;
+}
+
+.package-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.package-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(124,58,237,0.2);
+  transition: 0.3s;
+}
+
+.package-card:hover {
+  transform: translateY(-10px);
+}
+
+.package-card h3 {
+  color: #6d28d9;
+}
+
+.days {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #9333ea;
+}
+
+/* PRICE */
+.price-box {
+  background: #f3e8ff;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.price-box span {
+  color: #7c3aed;
+  font-weight: bold;
+}
+
+/* LIST */
+.package-card ul {
+  list-style: none;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.package-card ul li {
+  margin-bottom: 8px;
+}
+
+/* BUTTON */
+.package-card button {
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.package-card button:hover {
+  transform: scale(1.05);
+}
+
+
+.wish-box {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.wish-box textarea {
+  width: 100%;
+  height: 70px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  resize: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.wish-btn {
+  margin-top: 8px;
+  width: 100%;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  border: none;
+  padding: 8px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.wish-btn:hover {
+  transform: scale(1.03);
+}
+
+/* TAXI + FLIGHTS COMMON */
+.taxi, .flights {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f3e8ff, #ede9fe);
+}
+
+.taxi h2, .flights h2 {
+  font-size: 32px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.taxi p, .flights p {
+  color: #6b21a8;
+  margin-bottom: 30px;
+}
+
+/* CONTAINER */
+.taxi-container, .flight-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.taxi-card, .flight-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(124,58,237,0.2);
+  transition: 0.3s;
+}
+
+.taxi-card:hover, .flight-card:hover {
+  transform: translateY(-10px);
+}
+
+.taxi-card h3, .flight-card h3 {
+  color: #6d28d9;
+}
+
+.taxi-card ul, .flight-card ul {
+  list-style: none;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.taxi-card ul li, .flight-card ul li {
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #7c3aed;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.taxi-card button, .flight-card button {
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}

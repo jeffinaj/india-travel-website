@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+<header class="book-header">
+  <h1>Complete Your Booking</h1>
+</header>
+
+<section class="booking-container">
+
+  <!-- PACKAGE INFO -->
+  <div class="booking-box">
+    <h2 id="packageName">Selected Package</h2>
+    <p>Enjoy your trip with best services and comfort.</p>
+  </div>
+
+  <!-- USER FORM -->
+  <div class="booking-box">
+    <h3>Your Details</h3>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="date" required>
+  </div>
+
+  <!-- CUSTOM SUGGESTION -->
+  <div class="booking-box">
+    <h3>Your Suggestions</h3>
+    <textarea placeholder="Any special requests..."></textarea>
+  </div>
+
+  <!-- PAYMENT -->
+  <div class="booking-box">
+    <h3>Payment Details</h3>
+    <input type="text" placeholder="Card Number">
+    <input type="text" placeholder="Card Holder Name">
+    <input type="month">
+    <input type="text" placeholder="CVV">
+  </div>
+
+  <!-- SUBMIT -->
+  <button class="book-btn" onclick="submitBooking()">Confirm Booking</button>
+
+</section>
+
+<script>
+document.getElementById("packageName").innerText =
+  localStorage.getItem("selectedPackage") || "Your Package";
+
+function submitBooking(){
+  alert("Booking Successful! 🎉");
+}
+</script>
+
+</body>
+</html>

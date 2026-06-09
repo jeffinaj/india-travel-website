@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Taxi Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="taxi.css">
+</head>
+<body>
+
+<header class="taxi-header">
+  <h1>Book Your Taxi</h1>
+</header>
+
+<section class="taxi-booking-container">
+
+  <!-- TRIP DETAILS -->
+  <div class="box">
+    <h2>Trip Details</h2>
+    <input type="text" placeholder="Pickup Location" required>
+    <input type="text" placeholder="Drop Location" required>
+    <input type="date" required>
+    <input type="time" required>
+  </div>
+
+  <!-- CAB TYPE -->
+  <div class="box">
+    <h2>Select Cab Type</h2>
+    <select>
+      <option>Mini (4 Seater)</option>
+      <option>Sedan (4 Seater)</option>
+      <option>SUV (6 Seater)</option>
+    </select>
+  </div>
+
+  <!-- PASSENGER -->
+  <div class="box">
+    <h2>Passenger Details</h2>
+    <input type="text" placeholder="Full Name">
+    <input type="tel" placeholder="Phone Number">
+  </div>
+
+  <!-- SPECIAL REQUEST -->
+  <div class="box">
+    <h2>Special Request</h2>
+    <textarea placeholder="Any special requirements..."></textarea>
+  </div>
+
+  <!-- PAYMENT -->
+  <div class="box">
+    <h2>Payment Details</h2>
+    <input type="text" placeholder="Card Number">
+    <input type="text" placeholder="Card Holder Name">
+    <input type="month">
+    <input type="text" placeholder="CVV">
+  </div>
+
+  <!-- BUTTON -->
+  <button class="taxi-btn" onclick="confirmTaxi()">Confirm Taxi Booking</button>
+
+</section>
+
+<script>
+function confirmTaxi(){
+  alert("Taxi booked successfully 🚖");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f3e8ff, #ede9fe);
+}
+
+/* HEADER */
+.taxi-header {
+  background: linear-gradient(90deg, #6d28d9, #a855f7);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* CONTAINER */
+.taxi-booking-container {
+  max-width: 900px;
+  margin: 30px auto;
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* BOX */
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(124,58,237,0.2);
+}
+
+.box h2 {
+  margin-bottom: 10px;
+  color: #6d28d9;
+}
+
+/* INPUT */
+.box input,
+.box select,
+.box textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* BUTTON */
+.taxi-btn {
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border: none;
+  padding: 12px;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.taxi-btn:hover {
+  transform: scale(1.05);
+}
